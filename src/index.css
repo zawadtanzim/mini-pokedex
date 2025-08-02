@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+/* html, body {
+  height: 100%;
+  margin: 0;
+}
+
+.container {
+  min-height: 100vh;
+  min-width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  width: 256px;
+  text-align: center;
+  padding: 12px;
+}
+
+.card img {
+  display: block;
+  margin: 0 auto;
+}
+
+.card h1 {
+  font-weight: bold;
+  text-transform: capitalize;
+} */
+
+
+/* .page-container {
+  min-height: 100vh;
+  min-width: 100vw;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.pokemon-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.page-change-container{
+  display: flex;  
+  justify-content: space-between;
+  width: 400px;
+}
+
+
+.pokemon-link {
+  color: blue;
+  text-transform: capitalize;
+}
+
+.pokemon-link:hover {
+  text-decoration: underline;
+}
+
+.nav-button {
+  background-color: blue;
+  color: white;
+  padding: 4px 16px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.nav-button:disabled {
+  opacity: 50%;
+  cursor: not-allowed;
+}
+
+.container-wrapper {
+  width: 100%;
+  max-width: 500px;
+} */
+
